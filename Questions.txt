@@ -1,0 +1,17 @@
+1. Write a program to convert temperature from degree centigrade to Fahrenheit. °F = C*9/5+32
+2. Write a C program to input a number and check whether it is even or odd using the bitwise AND operator.
+3. Create a menu-driven C program to perform basic arithmetic operations (+, -,*, /, %) using switch   statements.
+4. Write a a C program to check whether the number is prime or not.
+5. Write a C program to print Floyd's triangle.
+6. Write a C program to input n integers into an array and find the maximum and minimum elements.
+7. Implement matrix addition and matrix multiplication using two-dimensional arrays.
+8. Write a program to read a character and check the palindrome
+9. Write a C program using a function that accepts two numbers and swaps them by passing parameters by reference.
+10. Write a recursive function to calculate factorial of a number.
+11. Write a C program to search for a number in a given array. Use function and pass the array to the function. the function should return the index of the searched element. If not found it should return -1.
+12. Write a program to store values of 10 students record using structure. Use function to store record and print the record
+13. Write #define SQUARE(x) ... that correctly squares any arithmetic expression.
+14. Define a structure Student (roll_no, name, marks). Write a C program to:
+    Accept data of 5 students.
+    Store it in a file using fwrite().
+    Read the file using fread() and display student details whose marks are above 75.
