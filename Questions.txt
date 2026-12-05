@@ -13,5 +13,5 @@
 13. Write #define SQUARE(x) ... that correctly squares any arithmetic expression.
 14. Define a structure Student (roll_no, name, marks). Write a C program to:
     Accept data of 5 students.
-    Store it in a file using fwrite().
-    Read the file using fread() and display student details whose marks are above 75.
+    Store it in a file.
+    Read the file and display student details whose marks are above 75.
